@@ -45,7 +45,7 @@ jobs:
           cd "${work_dir}"
 
           gh auth setup-git
-          git clone --branch main --single-branch             https://github.com/zacharydigital/GEOFlow.git GEOFlow
+          git clone --branch main --single-branch             https://github.com/izanezx/GEOFlow.git GEOFlow
 
           cd GEOFlow
           git remote add upstream https://github.com/yaojingang/GEOFlow.git
@@ -64,7 +64,7 @@ jobs:
           {
             echo "## GEOFlow synchronization"
             echo
-            echo "- Target: \`zacharydigital/GEOFlow:main\`"
+            echo "- Target: \`izanezx/GEOFlow:main\`"
             echo "- Upstream: \`yaojingang/GEOFlow:main\`"
             echo "- Commit: \`${target_sha}\`"
             echo "- Result: target and upstream are identical"
